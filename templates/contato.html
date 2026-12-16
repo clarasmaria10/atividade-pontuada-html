@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CCSys - Contato</title>
+    <link rel="stylesheet" href="../static/contato.css">
 </head>
+
 <body>
     <header class="topo">
         <div class="container nav-conteudo">
@@ -20,38 +23,42 @@
         </div>
     </header>
 
-<section class="contato">
-    <h2>Contato</h2>
-    <p>Fale com a equipe da CCSys para tirar dúvidas, conhecer melhor os nossos serviços ou apresentar a sua ideia de sistema.</p>
+    <section class="contato">
+        <h2>Contato</h2>
+        <p>Fale com a equipe da CCSys para tirar dúvidas, conhecer melhor os nossos serviços ou apresentar a sua ideia
+            de sistema.</p>
 
-    <div class="contato-grid">
-        <div class="info-contato">
-            <h3>Canais de atendimento</h3>
-            <p><strong>E-mail:</strong> contato@ccsys.dev</p>
-            <p><strong>Telefone:</strong> (71) 96767-6767</p>
-            <p><strong>Horário:</strong> Segunda a sexta, das 09h às 18h</p>
-            <p><strong>CEOs:</strong> Camilla e Clara — CCSys</p>
+        <div class="contato-grid">
+            <div class="info-contato">
+                <h3>Canais de atendimento</h3>
+                <p><strong>E-mail:</strong> contato@ccsys.dev</p>
+                <p><strong>Telefone:</strong> (71) 96767-6767</p>
+                <p><strong>Horário:</strong> Segunda a sexta, das 09h às 18h</p>
+                <p><strong>CEOs:</strong> Camilla e Clara — CCSys</p>
+            </div>
+
+            <form class="form-contato" action="#" method="post">
+                <label for="nome">Nome: </label>
+                <input type="text" id="nome" name="nome" placeholder="O seu nome" required>
+
+                <label for="email">E-mail: </label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+                <label for="mensagem">Mensagem: </label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como podemos ajudar no seu sistema?"
+                    required></textarea>
+
+                <button type="submit" class="btn-primario">Enviar mensagem</button>
+            </form>
         </div>
-
-        <form class="form-contato" action="#" method="post">
-            <label for="nome">Nome: </label>
-            <input type="text" id="nome" name="nome" placeholder="O seu nome" required>
-
-            <label for="email">E-mail: </label>
-            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
-
-            <label for="mensagem">Mensagem: </label>
-            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como podemos ajudar no seu sistema?" required></textarea>
-
-            <button type="submit" class="btn-primario">Enviar mensagem</button>
-        </form>
-    </div>
-</section>
+    </section>
 
     <footer class="rodape">
         <div class="container">
-        <p>&copy; {{ anoAtual }} - Todos os direitos reservados</p>
+            <img src="../static/img/logo.png" alt="Logo CCSys" class="logo-rodape">
+            <p>&copy; {{ anoAtual }} - Todos os direitos reservados</p>
         </div>
     </footer>
 </body>
+
 </html>
