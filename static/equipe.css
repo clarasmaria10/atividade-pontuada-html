@@ -1,0 +1,352 @@
+```css
+/* =========================================
+   CCSYS — EQUIPE
+   Design futurista e sofisticado
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --azul: #21204b;
+    --creme: #f6e8da;
+    --lavanda: #d5d4e6;
+    --branco: #ffffff;
+    --lavanda-clara: #eeedf7;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background:
+        radial-gradient(circle at 8% 20%, rgba(213, 212, 230, 0.5), transparent 28%),
+        radial-gradient(circle at 92% 80%, rgba(213, 212, 230, 0.4), transparent 28%),
+        var(--creme);
+    color: var(--azul);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.container {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.topo {
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--lavanda);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.marca {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--azul);
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--azul);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: var(--azul);
+    text-decoration: underline;
+    text-decoration-color: #aaa7d1;
+    text-underline-offset: 5px;
+}
+
+/* =========================================
+   SEÇÃO DA EQUIPE
+========================================= */
+
+#equipe {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 55px 20px 65px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* TÍTULO */
+
+#equipe > h2 {
+    grid-column: 1 / -1;
+    font-size: 2.7rem;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    color: var(--azul);
+    margin-bottom: -12px;
+}
+
+#equipe > h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--azul), #aaa7d1);
+    border-radius: 10px;
+    margin-top: 9px;
+}
+
+/* DESCRIÇÃO */
+
+#equipe > p {
+    grid-column: 1 / -1;
+    max-width: 750px;
+    color: #55536f;
+    font-size: 1.02rem;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   CARDS DOS INTEGRANTES
+========================================= */
+
+#equipe article {
+    position: relative;
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(213, 212, 230, 0.9);
+    border-radius: 17px;
+
+    padding: 28px;
+
+    box-shadow: 0 8px 25px rgba(33, 32, 75, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* DETALHE LATERAL */
+
+#equipe article::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+
+    background: linear-gradient(
+        180deg,
+        var(--azul),
+        #aaa7d1,
+        var(--lavanda)
+    );
+}
+
+/* SÍMBOLO DECORATIVO */
+
+#equipe article::after {
+    content: "✧";
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    font-size: 2.8rem;
+    color: rgba(170, 167, 209, 0.3);
+    pointer-events: none;
+}
+
+/* EFEITO HOVER */
+
+#equipe article:hover {
+    transform: translateY(-7px);
+    border-color: #aaa7d1;
+    box-shadow: 0 16px 35px rgba(33, 32, 75, 0.12);
+}
+
+/* =========================================
+   NOME DOS INTEGRANTES
+========================================= */
+
+#equipe article h3 {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--azul);
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+/* =========================================
+   CARGO / FUNÇÃO
+========================================= */
+
+#equipe article p:first-of-type {
+    display: inline-block;
+
+    background: var(--lavanda-clara);
+    color: var(--azul);
+
+    border: 1px solid var(--lavanda);
+    border-radius: 30px;
+
+    padding: 7px 12px;
+
+    font-size: 0.82rem;
+    font-weight: 700;
+
+    margin-bottom: 16px;
+}
+
+/* =========================================
+   DESCRIÇÃO DOS INTEGRANTES
+========================================= */
+
+#equipe article p:last-of-type {
+    color: #55536f;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+/* =========================================
+   ÚLTIMO CARD
+========================================= */
+
+#equipe article:last-of-type:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc(50% - 11px);
+    justify-self: center;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.rodape {
+    background: rgba(255, 255, 255, 0.94);
+    border-top: 1px solid var(--lavanda);
+    padding: 22px 0;
+    text-align: center;
+    color: var(--azul);
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .nav-conteudo {
+        justify-content: center;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #equipe {
+        padding: 40px 20px 50px;
+        gap: 18px;
+    }
+
+    #equipe > h2 {
+        font-size: 2.2rem;
+    }
+
+    #equipe article {
+        padding: 23px;
+    }
+
+    #equipe article h3 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 600px) {
+
+    #equipe {
+        grid-template-columns: 1fr;
+        padding: 35px 18px 45px;
+    }
+
+    #equipe > h2,
+    #equipe > p {
+        grid-column: 1;
+    }
+
+    #equipe > h2 {
+        font-size: 2rem;
+    }
+
+    #equipe article {
+        width: 100%;
+        padding: 23px 20px;
+    }
+
+    #equipe article:last-of-type {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    #equipe article h3 {
+        font-size: 1.35rem;
+    }
+
+    #equipe article p:first-of-type {
+        font-size: 0.78rem;
+    }
+
+    #equipe article p:last-of-type {
+        font-size: 0.92rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 0.84rem;
+    }
+
+    #equipe > h2 {
+        font-size: 1.85rem;
+    }
+
+    #equipe article::after {
+        font-size: 2rem;
+        right: 13px;
+    }
+}
+```

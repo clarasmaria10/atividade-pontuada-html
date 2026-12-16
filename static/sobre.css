@@ -1,0 +1,285 @@
+```css
+/* =========================================
+   CCSYS — PÁGINA SOBRE
+   Identidade futurista e sofisticada
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --azul: #21204b;
+    --creme: #f6e8da;
+    --lavanda: #d5d4e6;
+    --branco: #ffffff;
+    --lavanda-clara: #eeedf7;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background:
+        radial-gradient(circle at 5% 20%, rgba(213, 212, 230, 0.45), transparent 28%),
+        radial-gradient(circle at 95% 80%, rgba(213, 212, 230, 0.4), transparent 28%),
+        var(--creme);
+    color: var(--azul);
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.container {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.topo {
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--lavanda);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.marca {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--azul);
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--azul);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: var(--azul);
+    text-decoration: underline;
+    text-decoration-color: #aaa7d1;
+    text-underline-offset: 5px;
+}
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+main.container {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.sobre-historia {
+    position: relative;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(213, 212, 230, 0.9);
+    border-radius: 20px;
+    padding: 45px;
+    box-shadow: 0 10px 35px rgba(33, 32, 75, 0.06);
+    overflow: hidden;
+}
+
+/* DETALHE DECORATIVO */
+
+.sobre-historia::after {
+    content: "✧";
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    font-size: 5rem;
+    color: rgba(170, 167, 209, 0.22);
+    pointer-events: none;
+}
+
+/* =========================================
+   TÍTULO PRINCIPAL
+========================================= */
+
+.sobre-historia h1 {
+    font-size: 2.7rem;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    color: var(--azul);
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.sobre-historia h1::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--azul), #aaa7d1);
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* =========================================
+   SUBTÍTULOS
+========================================= */
+
+.sobre-historia h2 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--azul);
+    margin-top: 30px;
+    margin-bottom: 13px;
+    padding-left: 15px;
+    border-left: 4px solid #aaa7d1;
+    letter-spacing: -0.4px;
+}
+
+/* =========================================
+   PARÁGRAFOS
+========================================= */
+
+.sobre-historia p {
+    color: #55536f;
+    font-size: 1rem;
+    line-height: 1.85;
+    margin-bottom: 17px;
+    text-align: justify;
+    max-width: 900px;
+}
+
+.sobre-historia strong {
+    color: var(--azul);
+    font-weight: 700;
+}
+
+/* =========================================
+   DESTAQUE NOS VALORES DA EMPRESA
+========================================= */
+
+.sobre-historia h2:nth-of-type(3) {
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+.sobre-historia h2:nth-of-type(3) ~ p {
+    background: var(--lavanda-clara);
+    border: 1px solid rgba(213, 212, 230, 0.8);
+    border-radius: 12px;
+    padding: 17px 20px;
+    margin-bottom: 13px;
+    transition: 0.3s ease;
+}
+
+.sobre-historia h2:nth-of-type(3) ~ p:hover {
+    transform: translateX(5px);
+    border-color: #aaa7d1;
+    box-shadow: 0 5px 15px rgba(33, 32, 75, 0.07);
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.rodape {
+    background: rgba(255, 255, 255, 0.94);
+    border-top: 1px solid var(--lavanda);
+    padding: 22px 0;
+    text-align: center;
+    color: var(--azul);
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .nav-conteudo {
+        justify-content: center;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    main.container {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .sobre-historia {
+        padding: 30px 25px;
+    }
+
+    .sobre-historia h1 {
+        font-size: 2.2rem;
+    }
+
+    .sobre-historia h2 {
+        font-size: 1.25rem;
+    }
+
+    .sobre-historia p {
+        font-size: 0.95rem;
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 0.84rem;
+    }
+
+    .sobre-historia {
+        padding: 25px 18px;
+        border-radius: 15px;
+    }
+
+    .sobre-historia h1 {
+        font-size: 1.9rem;
+    }
+
+    .sobre-historia h2 {
+        font-size: 1.12rem;
+        margin-top: 25px;
+    }
+
+    .sobre-historia h2:nth-of-type(3) ~ p {
+        padding: 14px;
+    }
+
+    .sobre-historia::after {
+        font-size: 3rem;
+        right: 15px;
+    }
+}
+```
