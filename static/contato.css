@@ -314,7 +314,10 @@ body {
     font-size: 0.9rem;
 }
 
-/* RESPONSIVIDADE */
+.logo-rodape {
+    width: 120px; /* Ajuste esse valor se quiser maior ou menor */
+    height: auto;
+}
 
 @media (max-width: 768px) {
     .nav-conteudo {
