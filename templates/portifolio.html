@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CCSys - Portifolio</title>
-    <link rel="stylesheet" href="../static/portifolio.css">
+    <!-- Caminho ajustado para /static/ -->
+    <link rel="stylesheet" href="/static/portifolio.css">
 </head>
 
 <body>
@@ -13,15 +14,17 @@
     <header class="topo">
         <div class="container nav-conteudo">
             <a href="/" class="marca">
-                <img src="../img/logo.png" alt="Logo CCSys" class="logo">
+                <!-- Caminho ajustado para /static/img/ (lembre-se de mover a pasta img para dentro de static) -->
+                <img src="/static/img/logo.png" alt="Logo CCSys" class="logo">
             </a>
             <nav class="menu">
-                <a href="/templates/index.html" class="ativo">Home</a>
-                <a href="/templates/sobre.html">Sobre</a>
-                <a href="/templates/equipe.html">Equipe</a>
-                <a href="/templates/portifolio.html">Portifólio</a>
-                <a href="/templates/servicos.html">Serviços</a>
-                <a href="/templates/contato.html">Contato</a>
+                <!-- Links ajustados para as rotas sem /templates/ e sem .html -->
+                <a href="/">Home</a>
+                <a href="/sobre">Sobre</a>
+                <a href="/equipe">Equipe</a>
+                <a href="/portifolio" class="ativo">Portifólio</a>
+                <a href="/servicos">Serviços</a>
+                <a href="/contato">Contato</a>
             </nav>
         </div>
     </header>
@@ -94,7 +97,7 @@
 
     <footer class="rodape">
         <div class="container">
-            <img src="../img/logo.png" alt="Logo CCSys" class="logo-rodape">
+            <img src="/static/img/logo.png" alt="Logo CCSys" class="logo-rodape">
             <p>&copy; {{ anoAtual }} - Todos os direitos reservados</p>
         </div>
     </footer>
