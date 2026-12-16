@@ -1,6 +1,11 @@
+from datetime import datetime
 from flask import Flask, render_template
 
 app = Flask(__name__)
+
+@app.context_processor
+def ano_atual():
+    return {"anoAtual": datetime.now().year}
 
 @app.route("/")
 def index():
