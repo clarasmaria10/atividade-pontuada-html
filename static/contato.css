@@ -387,3 +387,8 @@ body {
         transition: none !important;
     }
 }
+
+.imagem-contato {
+    width: 150px;
+    height: auto;
+}
