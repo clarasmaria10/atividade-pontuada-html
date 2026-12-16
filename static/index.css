@@ -6,8 +6,8 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #faf7f2;
-    color: #222222;
+    background-color: #f6e8da;
+    color: #21204b;
     line-height: 1.5;
 }
 
@@ -19,7 +19,7 @@ body {
 
 .topo {
     background-color: #ffffff;
-    border-bottom: 1px solid #e6dfd5;
+    border-bottom: 1px solid #d5d4e6;
     padding: 16px 0;
 }
 
@@ -34,7 +34,7 @@ body {
 .marca {
     font-size: 1.25rem;
     font-weight: bold;
-    color: #1f6f5c;
+    color: #21204b;
     text-decoration: none;
 }
 
@@ -46,18 +46,22 @@ body {
 
 .menu a {
     text-decoration: none;
-    color: #444444;
+    color: #21204b;
     font-weight: 500;
 }
 
 .menu a.ativo,
 .menu a:hover {
-    color: #1f6f5c;
+    color: #21204b;
+    text-decoration: underline;
+    text-decoration-color: #d5d4e6;
+    text-thickness: 2px;
+    text-underline-offset: 4px;
 }
 
 .hero {
-    background-color: #1f6f5c;
-    color: #ffffff;
+    background-color: #21204b;
+    color: #f6e8da;
     border-radius: 16px;
     padding: 48px 32px;
     margin: 32px 0;
@@ -65,7 +69,9 @@ body {
 
 .etiqueta {
     display: inline-block;
-    background-color: rgba(255, 255, 255, 0.16);
+    background-color: #d5d4e6;
+    color: #21204b;
+    font-weight: bold;
     padding: 6px 12px;
     border-radius: 999px;
     font-size: 0.85rem;
@@ -76,11 +82,12 @@ body {
     font-size: 2rem;
     max-width: 650px;
     margin-bottom: 14px;
+    color: #ffffff;
 }
 
 .hero p {
     max-width: 580px;
-    color: #eef7f4;
+    color: #f6e8da;
     margin-bottom: 24px;
 }
 
@@ -100,14 +107,14 @@ body {
 }
 
 .btn-primario {
-    background-color: #f4a261;
-    color: #1b1b1b;
+    background-color: #f6e8da;
+    color: #21204b;
 }
 
 .btn-secundario {
     background-color: transparent;
-    color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: #d5d4e6;
+    border: 1px solid #d5d4e6;
 }
 
 .destaques {
@@ -119,28 +126,28 @@ body {
 
 .card {
     background-color: #ffffff;
-    border: 1px solid #e6dfd5;
+    border: 1px solid #d5d4e6;
     border-radius: 12px;
     padding: 24px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 6px 18px rgba(33, 32, 75, 0.06);
 }
 
 .card h2 {
     font-size: 1.1rem;
     margin-bottom: 8px;
-    color: #1f6f5c;
+    color: #21204b;
 }
 
 .card p {
-    color: #333333;
+    color: #21204b;
     font-size: 0.96rem;
 }
 
 .rodape {
     background-color: #ffffff;
-    border-top: 1px solid #e6dfd5;
+    border-top: 1px solid #d5d4e6;
     padding: 20px 0;
     text-align: center;
-    color: #666666;
+    color: #21204b;
     font-size: 0.9rem;
 }
