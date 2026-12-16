@@ -423,3 +423,28 @@ main {
         transition: none !important;
     }
 }
+<<<<<<< HEAD
+=======
+
+.logo-rodape {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 12px;
+    transition: transform 0.3s ease;
+}
+
+.logo-rodape:hover {
+    transform: scale(1.08);
+}
+
+.rodape {
+    background: rgba(255, 255, 255, 0.94);
+    border-top: 1px solid var(--lavanda);
+    padding: 25px 0;
+    text-align: center;
+    color: var(--azul);
+    font-size: 0.9rem;
+}
+>>>>>>> 5b4723356d11b7b401b8077b06414cbf4a289ed4
