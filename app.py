@@ -1,5 +1,5 @@
 from datetime import datetime
-from flask import Flask, render_template
+from flask import Flask, render_template, send_from_directory
 
 app = Flask(__name__)
 
@@ -47,6 +47,10 @@ def servicos():
         },
     ]
     return render_template("servicos.html", servicos=lista_servicos)
+
+@app.route('/img/<path:filename>')
+def imagens(filename):
+    return send_from_directory('img', filename)
 
 if __name__ == "__main__":
     app.run(debug=True)
