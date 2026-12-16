@@ -29,7 +29,24 @@ def equipe():
 
 @app.route("/servicos")
 def servicos():
-    return render_template("servicos.html")
+    lista_servicos = [
+        {
+            "nome": "Banho e Tosa",
+            "descricao": "Banho quentinho, secagem cuidadosa e tosa higiênica ou na tesoura.",
+            "imagem": "img/banhoetosa.jpg",
+        },
+        {
+            "nome": "Consulta Veterinária",
+            "descricao": "Acompanhamento de rotina, check-up e orientações de saúde.",
+            "imagem": "img/consulta-veterinaria.jpg",
+        },
+        {
+            "nome": "Creche e Hospedagem",
+            "descricao": "Espaço seguro e supervisionado para o seu pet brincar e descansar.",
+            "imagem": "img/creche.jpg",
+        },
+    ]
+    return render_template("servicos.html", servicos=lista_servicos)
 
 if __name__ == "__main__":
     app.run(debug=True)
