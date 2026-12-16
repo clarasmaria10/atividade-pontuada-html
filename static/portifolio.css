@@ -226,12 +226,8 @@ main {
 }
 
 .logo-rodape {
-    width: 110px;
+    width: 120px; /* Ajuste esse valor se quiser maior ou menor */
     height: auto;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto 12px;
-    transition: transform 0.3s ease;
 }
 
 .logo-rodape:hover {
