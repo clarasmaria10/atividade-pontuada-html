@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -29,6 +30,8 @@ body {
     padding: 0 20px;
 }
 
+/* CABEÇALHO */
+
 .topo {
     background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(12px);
@@ -48,11 +51,22 @@ body {
 }
 
 .marca {
-    font-size: 1.3rem;
-    font-weight: 800;
-    color: var(--azul);
+    display: flex;
+    align-items: center;
     text-decoration: none;
-    letter-spacing: -0.8px;
+    flex-shrink: 0;
+}
+
+.logo {
+    width: 130px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
 }
 
 .menu {
@@ -76,6 +90,8 @@ body {
     text-decoration-color: #aaa7d1;
     text-underline-offset: 5px;
 }
+
+/* CONTATO */
 
 .contato {
     max-width: 1040px;
@@ -126,6 +142,8 @@ body {
     margin-bottom: 38px;
 }
 
+/* ORGANIZAÇÃO DOS CARDS */
+
 .contato-grid {
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;
@@ -133,9 +151,12 @@ body {
     align-items: stretch;
 }
 
+/* INFORMAÇÕES DE CONTATO */
+
 .info-contato {
     position: relative;
     overflow: hidden;
+
     background: linear-gradient(
         145deg,
         #21204b,
@@ -178,6 +199,8 @@ body {
 .info-contato strong {
     color: var(--lavanda);
 }
+
+/* FORMULÁRIO */
 
 .form-contato {
     background: rgba(255, 255, 255, 0.92);
@@ -239,10 +262,11 @@ body {
     min-height: 120px;
 }
 
+/* BOTÃO */
+
 .btn-primario {
     display: inline-block;
     width: 100%;
-
     padding: 14px 22px;
 
     background: var(--azul);
@@ -265,6 +289,8 @@ body {
     box-shadow: 0 9px 20px rgba(33, 32, 75, 0.18);
 }
 
+/* ANIMAÇÃO */
+
 @keyframes brilho {
     0%, 100% {
         transform: scale(1) rotate(0deg);
@@ -277,19 +303,27 @@ body {
     }
 }
 
+/* RODAPÉ */
+
 .rodape {
     background: rgba(255, 255, 255, 0.94);
     border-top: 1px solid var(--lavanda);
-    padding: 22px 0;
+    padding: 25px 0;
     text-align: center;
     color: var(--azul);
     font-size: 0.9rem;
 }
 
-@media (max-width: 768px) {
+/* RESPONSIVIDADE */
 
+@media (max-width: 768px) {
     .nav-conteudo {
         justify-content: center;
+    }
+
+    .logo {
+        width: 115px;
+        height: 55px;
     }
 
     .menu {
@@ -312,7 +346,6 @@ body {
 }
 
 @media (max-width: 520px) {
-
     .menu {
         gap: 10px;
     }
@@ -344,6 +377,8 @@ body {
     }
 }
 
+/* ACESSIBILIDADE */
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -351,26 +386,4 @@ body {
         animation: none !important;
         transition: none !important;
     }
-}
-
-.logo-rodape {
-    width: 110px;
-    height: auto;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto 12px;
-    transition: transform 0.3s ease;
-}
-
-.logo-rodape:hover {
-    transform: scale(1.08);
-}
-
-.rodape {
-    background: rgba(255, 255, 255, 0.94);
-    border-top: 1px solid var(--lavanda);
-    padding: 25px 0;
-    text-align: center;
-    color: var(--azul);
-    font-size: 0.9rem;
 }

@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -29,11 +30,12 @@ body {
     padding: 0 20px;
 }
 
+/* CABEÇALHO */
 .topo {
     background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--lavanda);
-    padding: 16px 0;
+    padding: 12px 0;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -48,13 +50,26 @@ body {
 }
 
 .marca {
-    font-size: 1.25rem;
-    font-weight: bold;
-    color: var(--azul);
+    display: flex;
+    align-items: center;
     text-decoration: none;
-    letter-spacing: -0.5px;
+    flex-shrink: 0;
 }
 
+/* LOGO DO CABEÇALHO */
+.logo {
+    width: 140px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+/* MENU */
 .menu {
     display: flex;
     gap: 18px;
@@ -77,6 +92,7 @@ body {
     text-underline-offset: 5px;
 }
 
+/* CONTEÚDO PRINCIPAL */
 main.container {
     padding-top: 55px;
     padding-bottom: 55px;
@@ -166,19 +182,39 @@ main.container {
     box-shadow: 0 5px 15px rgba(33, 32, 75, 0.07);
 }
 
+/* RODAPÉ */
 .rodape {
     background: rgba(255, 255, 255, 0.94);
     border-top: 1px solid var(--lavanda);
-    padding: 22px 0;
+    padding: 25px 0;
     text-align: center;
     color: var(--azul);
     font-size: 0.9rem;
 }
 
+.logo-rodape {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 12px;
+    transition: transform 0.3s ease;
+}
+
+.logo-rodape:hover {
+    transform: scale(1.08);
+}
+
+/* TABLETS E CELULARES */
 @media (max-width: 768px) {
 
     .nav-conteudo {
         justify-content: center;
+    }
+
+    .logo {
+        width: 115px;
+        height: 55px;
     }
 
     .menu {
@@ -209,6 +245,7 @@ main.container {
     }
 }
 
+/* CELULARES PEQUENOS */
 @media (max-width: 480px) {
 
     .menu {
@@ -241,26 +278,4 @@ main.container {
         font-size: 3rem;
         right: 15px;
     }
-}
-
-.logo-rodape {
-    width: 110px;
-    height: auto;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto 12px;
-    transition: transform 0.3s ease;
-}
-
-.logo-rodape:hover {
-    transform: scale(1.08);
-}
-
-.rodape {
-    background: rgba(255, 255, 255, 0.94);
-    border-top: 1px solid var(--lavanda);
-    padding: 25px 0;
-    text-align: center;
-    color: var(--azul);
-    font-size: 0.9rem;
 }
